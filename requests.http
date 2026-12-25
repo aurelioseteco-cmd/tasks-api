@@ -1,0 +1,20 @@
+### criar
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{ "title": "Estudar camadas" }
+
+### titulo vazio (deve dar 400)
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{ "title": "" }
+
+### listar
+GET http://localhost:3000/tasks
+
+### id invalido (400)
+GET http://localhost:3000/tasks/123
+
+### id valido mas inexistente (404)
+GET http://localhost:3000/tasks/6f1c2f9e-0c1a-4a55-8d3e-2f3f6d8f9a10
